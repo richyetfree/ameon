@@ -1,0 +1,7 @@
+targetDir: ./test-repos
+repos:
+  - url: https://github.com/anthropics/anthropic-sdk-typescript
+    branch: main
+    name: anthropic-sdk
+  - url: https://github.com/microsoft/TypeScript
+    branch: main

@@ -1,0 +1,17 @@
+{
+  "name": "@ameon/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "ameon": "./dist/cli-entry.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "cli": "tsx src/cli-entry.ts"
+  },
+  "dependencies": {
+    "@ameon/shared": "workspace:*",
+    "@ameon/github": "workspace:*",
+    "commander": "^12.1.0"
+  }
+}

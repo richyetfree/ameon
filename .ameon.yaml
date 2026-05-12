@@ -1,0 +1,7 @@
+targetDir: ./repos
+repos:
+  - url: https://github.com/anthropics/anthropic-sdk-typescript
+    branch: main
+    name: anthropic-sdk
+  - url: https://github.com/vercel/next.js
+    branch: canary
